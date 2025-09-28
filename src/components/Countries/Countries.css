@@ -4,3 +4,16 @@
     grid-template-columns: repeat(3,1fr);
     gap:20px;
 }
+
+.visited-flags-container
+{
+    display:grid;
+    grid-template-columns: repeat(6,1fr);
+    gap:2px;
+    margin-bottom: 10px;
+}
+
+.visited-flags-container img
+{
+    width:150px;
+}
